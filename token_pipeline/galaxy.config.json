@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "technology": {
+    "technology": "flutter",
+    "stateManagement": "bloc",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "generator": "ai"
+  },
+  "integration": {
+    "baseUrl": "",
+    "baseUrlMode": "global",
+    "sectionBaseUrls": {},
+    "sectionNames": {},
+    "calls": []
+  }
+}

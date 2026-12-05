@@ -1,0 +1,30 @@
+class TypographyTokens {
+  static const double fontSize8 = 8;
+  static const double fontSize9 = 9;
+  static const double fontSize10 = 10;
+  static const double fontSize11 = 11;
+  static const double fontSize12 = 12;
+  static const double fontSize14 = 14;
+  static const double fontSize16 = 16;
+  static const double fontSize17 = 17;
+  static const double fontSize18 = 18;
+  static const double fontSize20 = 20;
+  static const double fontSize21 = 21;
+  static const double fontSize26 = 26;
+  static const double fontSize61 = 61;
+  static const double fontSize16_26 = 16.26;
+  static const double fontSize24_3 = 24.3;
+  static const double fontSize11_79 = 11.79;
+  static const double fontSize22_29 = 22.29;
+  static const double fontSize18_82 = 18.82;
+  static const double fontSize9_41 = 9.41;
+  static const double fontSize22_16 = 22.16;
+  static const double fontSize20_31 = 20.31;
+  static const double fontSize24_01 = 24.01;
+  static const double fontSize132_96 = 132.96;
+  static const String fontFamilyPilatExtended = "Pilat Extended";
+  static const String fontFamilyInter = "Inter";
+  static const double fontWeight400 = 400;
+  static const double fontWeight500 = 500;
+  static const double fontWeight600 = 600;
+}

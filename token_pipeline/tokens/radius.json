@@ -1,0 +1,26 @@
+{
+  "0": {
+    "$type": "number",
+    "$value": 0
+  },
+  "5": {
+    "$type": "number",
+    "$value": 5
+  },
+  "8": {
+    "$type": "number",
+    "$value": 8
+  },
+  "20": {
+    "$type": "number",
+    "$value": 20
+  },
+  "50": {
+    "$type": "number",
+    "$value": 50
+  },
+  "18_47": {
+    "$type": "number",
+    "$value": 18.47
+  }
+}

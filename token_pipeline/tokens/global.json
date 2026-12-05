@@ -1,0 +1,355 @@
+{
+  "base": {
+    "black": {
+      "$type": "color",
+      "$value": "#000000",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:3",
+          "variableKey": "564c5c90fefd9ffa004a9afc9e49ca2358f5846c",
+          "variableName": "color/base/black",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "white": {
+      "$type": "color",
+      "$value": "#FFFFFF",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:25",
+          "variableKey": "b297776fabd50fad7e82fd6fad87ce06f0ce82dc",
+          "variableName": "color/base/white",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    }
+  },
+  "blue": {
+    "350": {
+      "$type": "color",
+      "$value": "#8CAAB9",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:12",
+          "variableKey": "f4b8ffecb1f866eee634542795eeadf1d15b8451",
+          "variableName": "color/blue/350",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "500": {
+      "$type": "color",
+      "$value": "#6F8793",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:11",
+          "variableKey": "cd6fe29f7d0f0643dcb90e6b69822abce4875f45",
+          "variableName": "color/blue/500",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "550": {
+      "$type": "color",
+      "$value": "#617D8A",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:10",
+          "variableKey": "a25d525df3b0817f10226cef4d98ff56ef9f6bac",
+          "variableName": "color/blue/550",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "650": {
+      "$type": "color",
+      "$value": "#455A64",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:9",
+          "variableKey": "3bb044d11b81594d5c88557b5ec9ee6481df0af7",
+          "variableName": "color/blue/650",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "750": {
+      "$type": "color",
+      "$value": "#2C4653",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:7",
+          "variableKey": "7252160c027fc6d82a4517d7ec99b1515262a2a0",
+          "variableName": "color/blue/750",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "751": {
+      "$type": "color",
+      "$value": "#3A3E47",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:8",
+          "variableKey": "53a7bad44cf47a0d528c40c4ecec7a743107fcff",
+          "variableName": "color/blue/751",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "800": {
+      "$type": "color",
+      "$value": "#263238",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:6",
+          "variableKey": "c03c95e2c88c38acff8131a08925cca25e030e2d",
+          "variableName": "color/blue/800",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "850": {
+      "$type": "color",
+      "$value": "#212832",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:5",
+          "variableKey": "1b150f2c44ad440f39fc43c14d6a954f25b6033e",
+          "variableName": "color/blue/850",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "900": {
+      "$type": "color",
+      "$value": "#151A21",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:4",
+          "variableKey": "32b71050e0682c978eccf337a950adeec97ef212",
+          "variableName": "color/blue/900",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    }
+  },
+  "neutral": {
+    "50": {
+      "$type": "color",
+      "$value": "#F5F5F5",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:20",
+          "variableKey": "dd3a98f05361f30e864670b98f43d2c70790b5fc",
+          "variableName": "color/neutral/50",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "51": {
+      "$type": "color",
+      "$value": "#FAFAFA",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:21",
+          "variableKey": "d9f86c1f02ec09dabe7f4cf76b3c163143c54b4f",
+          "variableName": "color/neutral/51",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "100": {
+      "$type": "color",
+      "$value": "#E0E0E0",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:17",
+          "variableKey": "3b585c3319945e1a96f773c9c42ab40b45586624",
+          "variableName": "color/neutral/100",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "101": {
+      "$type": "color",
+      "$value": "#EBEBEB",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:19",
+          "variableKey": "f1a326c3393d5677a9250d52e426895732460473",
+          "variableName": "color/neutral/101",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "200": {
+      "$type": "color",
+      "$value": "#D2D2D2",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:16",
+          "variableKey": "0627f6ad1fbb7daefdac1f9c2f5f0155db81b202",
+          "variableName": "color/neutral/200",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "300": {
+      "$type": "color",
+      "$value": "#B8B8B8",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:14",
+          "variableKey": "d915bde50779d24d62d77dcdda219556728038fb",
+          "variableName": "color/neutral/300",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "400": {
+      "$type": "color",
+      "$value": "#999999",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:13",
+          "variableKey": "6c7fa24ff8ec16077d853d8df31e8a5a554785fa",
+          "variableName": "color/neutral/400",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    }
+  },
+  "orange": {
+    "150": {
+      "$type": "color",
+      "$value": "#FFEBB9",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:24",
+          "variableKey": "f519bff7af55462aaba657021f7065c8c17929a9",
+          "variableName": "color/orange/150",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "200": {
+      "$type": "color",
+      "$value": "#FFBE9D",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:23",
+          "variableKey": "5df069d84d2d2f630205de15900df4dbb4b49afe",
+          "variableName": "color/orange/200",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "300": {
+      "$type": "color",
+      "$value": "#EB996E",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:18",
+          "variableKey": "a4f1d03d438fc4f4b45b7442341edc6f8cb611fd",
+          "variableName": "color/orange/300",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "301": {
+      "$type": "color",
+      "$value": "#FED36A",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:22",
+          "variableKey": "5af2700ecbd79afa5f3e6fdb2ed69b3157d1abfb",
+          "variableName": "color/orange/301",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    },
+    "550": {
+      "$type": "color",
+      "$value": "#BC9434",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:15",
+          "variableKey": "3cdc3397b845e1382208cd5ce9a23d39fc32d0fd",
+          "variableName": "color/orange/550",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:2",
+          "collectionName": "global",
+          "designId": null
+        }
+      }
+    }
+  }
+}

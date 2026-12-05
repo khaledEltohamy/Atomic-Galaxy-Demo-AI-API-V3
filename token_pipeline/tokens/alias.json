@@ -1,0 +1,44 @@
+{
+  "background": {
+    "primary": {
+      "$type": "color",
+      "$value": "{blue.850}",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:27",
+          "variableKey": "253c0f564e6a56da01d82279c8fb962a5292d1ea",
+          "variableName": "background/primary",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:26",
+          "collectionName": "alias",
+          "nodeId": "15:298",
+          "nodeName": "Chat",
+          "nodeType": "FRAME",
+          "page": "Pages",
+          "designId": "Chat"
+        }
+      }
+    }
+  },
+  "text": {
+    "primary": {
+      "$type": "color",
+      "$value": "{base.white}",
+      "$extensions": {
+        "figma": {
+          "variableId": "VariableID:1402:28",
+          "variableKey": "47a65cc8f9512068bb88d4c695d7f3f1e8c2a5f4",
+          "variableName": "text/primary",
+          "variableType": "color",
+          "collectionId": "VariableCollectionId:1402:26",
+          "collectionName": "alias",
+          "nodeId": "302:1092",
+          "nodeName": "Task Management App UI KIT",
+          "nodeType": "TEXT",
+          "page": "👍Thumbnail",
+          "designId": "Task Management App UI KIT"
+        }
+      }
+    }
+  }
+}

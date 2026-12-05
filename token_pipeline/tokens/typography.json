@@ -1,0 +1,120 @@
+{
+  "fontSize": {
+    "8": {
+      "$type": "number",
+      "$value": 8
+    },
+    "9": {
+      "$type": "number",
+      "$value": 9
+    },
+    "10": {
+      "$type": "number",
+      "$value": 10
+    },
+    "11": {
+      "$type": "number",
+      "$value": 11
+    },
+    "12": {
+      "$type": "number",
+      "$value": 12
+    },
+    "14": {
+      "$type": "number",
+      "$value": 14
+    },
+    "16": {
+      "$type": "number",
+      "$value": 16
+    },
+    "17": {
+      "$type": "number",
+      "$value": 17
+    },
+    "18": {
+      "$type": "number",
+      "$value": 18
+    },
+    "20": {
+      "$type": "number",
+      "$value": 20
+    },
+    "21": {
+      "$type": "number",
+      "$value": 21
+    },
+    "26": {
+      "$type": "number",
+      "$value": 26
+    },
+    "61": {
+      "$type": "number",
+      "$value": 61
+    },
+    "16_26": {
+      "$type": "number",
+      "$value": 16.26
+    },
+    "24_3": {
+      "$type": "number",
+      "$value": 24.3
+    },
+    "11_79": {
+      "$type": "number",
+      "$value": 11.79
+    },
+    "22_29": {
+      "$type": "number",
+      "$value": 22.29
+    },
+    "18_82": {
+      "$type": "number",
+      "$value": 18.82
+    },
+    "9_41": {
+      "$type": "number",
+      "$value": 9.41
+    },
+    "22_16": {
+      "$type": "number",
+      "$value": 22.16
+    },
+    "20_31": {
+      "$type": "number",
+      "$value": 20.31
+    },
+    "24_01": {
+      "$type": "number",
+      "$value": 24.01
+    },
+    "132_96": {
+      "$type": "number",
+      "$value": 132.96
+    }
+  },
+  "fontFamily": {
+    "Pilat Extended": {
+      "$type": "string",
+      "$value": "Pilat Extended"
+    },
+    "Inter": {
+      "$type": "string",
+      "$value": "Inter"
+    }
+  },
+  "fontWeight": {
+    "400": {
+      "$type": "number",
+      "$value": 400
+    },
+    "500": {
+      "$type": "number",
+      "$value": 500
+    },
+    "600": {
+      "$type": "number",
+      "$value": 600
+    }
+  }
+}

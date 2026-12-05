@@ -1,0 +1,3466 @@
+{
+  "width": {
+    "0": {
+      "$type": "number",
+      "$value": 0
+    },
+    "1": {
+      "$type": "number",
+      "$value": 1
+    },
+    "2": {
+      "$type": "number",
+      "$value": 2
+    },
+    "6": {
+      "$type": "number",
+      "$value": 6
+    },
+    "7": {
+      "$type": "number",
+      "$value": 7
+    },
+    "8": {
+      "$type": "number",
+      "$value": 8
+    },
+    "10": {
+      "$type": "number",
+      "$value": 10
+    },
+    "11": {
+      "$type": "number",
+      "$value": 11
+    },
+    "12": {
+      "$type": "number",
+      "$value": 12
+    },
+    "13": {
+      "$type": "number",
+      "$value": 13
+    },
+    "15": {
+      "$type": "number",
+      "$value": 15
+    },
+    "17": {
+      "$type": "number",
+      "$value": 17
+    },
+    "18": {
+      "$type": "number",
+      "$value": 18
+    },
+    "19": {
+      "$type": "number",
+      "$value": 19
+    },
+    "20": {
+      "$type": "number",
+      "$value": 20
+    },
+    "21": {
+      "$type": "number",
+      "$value": 21
+    },
+    "22": {
+      "$type": "number",
+      "$value": 22
+    },
+    "23": {
+      "$type": "number",
+      "$value": 23
+    },
+    "24": {
+      "$type": "number",
+      "$value": 24
+    },
+    "26": {
+      "$type": "number",
+      "$value": 26
+    },
+    "27": {
+      "$type": "number",
+      "$value": 27
+    },
+    "28": {
+      "$type": "number",
+      "$value": 28
+    },
+    "30": {
+      "$type": "number",
+      "$value": 30
+    },
+    "32": {
+      "$type": "number",
+      "$value": 32
+    },
+    "33": {
+      "$type": "number",
+      "$value": 33
+    },
+    "38": {
+      "$type": "number",
+      "$value": 38
+    },
+    "39": {
+      "$type": "number",
+      "$value": 39
+    },
+    "40": {
+      "$type": "number",
+      "$value": 40
+    },
+    "41": {
+      "$type": "number",
+      "$value": 41
+    },
+    "42": {
+      "$type": "number",
+      "$value": 42
+    },
+    "43": {
+      "$type": "number",
+      "$value": 43
+    },
+    "44": {
+      "$type": "number",
+      "$value": 44
+    },
+    "45": {
+      "$type": "number",
+      "$value": 45
+    },
+    "46": {
+      "$type": "number",
+      "$value": 46
+    },
+    "47": {
+      "$type": "number",
+      "$value": 47
+    },
+    "48": {
+      "$type": "number",
+      "$value": 48
+    },
+    "49": {
+      "$type": "number",
+      "$value": 49
+    },
+    "50": {
+      "$type": "number",
+      "$value": 50
+    },
+    "53": {
+      "$type": "number",
+      "$value": 53
+    },
+    "54": {
+      "$type": "number",
+      "$value": 54
+    },
+    "55": {
+      "$type": "number",
+      "$value": 55
+    },
+    "56": {
+      "$type": "number",
+      "$value": 56
+    },
+    "57": {
+      "$type": "number",
+      "$value": 57
+    },
+    "58": {
+      "$type": "number",
+      "$value": 58
+    },
+    "59": {
+      "$type": "number",
+      "$value": 59
+    },
+    "61": {
+      "$type": "number",
+      "$value": 61
+    },
+    "62": {
+      "$type": "number",
+      "$value": 62
+    },
+    "63": {
+      "$type": "number",
+      "$value": 63
+    },
+    "64": {
+      "$type": "number",
+      "$value": 64
+    },
+    "67": {
+      "$type": "number",
+      "$value": 67
+    },
+    "68": {
+      "$type": "number",
+      "$value": 68
+    },
+    "69": {
+      "$type": "number",
+      "$value": 69
+    },
+    "70": {
+      "$type": "number",
+      "$value": 70
+    },
+    "76": {
+      "$type": "number",
+      "$value": 76
+    },
+    "77": {
+      "$type": "number",
+      "$value": 77
+    },
+    "79": {
+      "$type": "number",
+      "$value": 79
+    },
+    "81": {
+      "$type": "number",
+      "$value": 81
+    },
+    "82": {
+      "$type": "number",
+      "$value": 82
+    },
+    "83": {
+      "$type": "number",
+      "$value": 83
+    },
+    "84": {
+      "$type": "number",
+      "$value": 84
+    },
+    "87": {
+      "$type": "number",
+      "$value": 87
+    },
+    "89": {
+      "$type": "number",
+      "$value": 89
+    },
+    "90": {
+      "$type": "number",
+      "$value": 90
+    },
+    "92": {
+      "$type": "number",
+      "$value": 92
+    },
+    "93": {
+      "$type": "number",
+      "$value": 93
+    },
+    "94": {
+      "$type": "number",
+      "$value": 94
+    },
+    "95": {
+      "$type": "number",
+      "$value": 95
+    },
+    "97": {
+      "$type": "number",
+      "$value": 97
+    },
+    "98": {
+      "$type": "number",
+      "$value": 98
+    },
+    "100": {
+      "$type": "number",
+      "$value": 100
+    },
+    "101": {
+      "$type": "number",
+      "$value": 101
+    },
+    "102": {
+      "$type": "number",
+      "$value": 102
+    },
+    "104": {
+      "$type": "number",
+      "$value": 104
+    },
+    "106": {
+      "$type": "number",
+      "$value": 106
+    },
+    "108": {
+      "$type": "number",
+      "$value": 108
+    },
+    "109": {
+      "$type": "number",
+      "$value": 109
+    },
+    "110": {
+      "$type": "number",
+      "$value": 110
+    },
+    "111": {
+      "$type": "number",
+      "$value": 111
+    },
+    "112": {
+      "$type": "number",
+      "$value": 112
+    },
+    "113": {
+      "$type": "number",
+      "$value": 113
+    },
+    "115": {
+      "$type": "number",
+      "$value": 115
+    },
+    "116": {
+      "$type": "number",
+      "$value": 116
+    },
+    "117": {
+      "$type": "number",
+      "$value": 117
+    },
+    "118": {
+      "$type": "number",
+      "$value": 118
+    },
+    "119": {
+      "$type": "number",
+      "$value": 119
+    },
+    "121": {
+      "$type": "number",
+      "$value": 121
+    },
+    "122": {
+      "$type": "number",
+      "$value": 122
+    },
+    "124": {
+      "$type": "number",
+      "$value": 124
+    },
+    "125": {
+      "$type": "number",
+      "$value": 125
+    },
+    "127": {
+      "$type": "number",
+      "$value": 127
+    },
+    "129": {
+      "$type": "number",
+      "$value": 129
+    },
+    "133": {
+      "$type": "number",
+      "$value": 133
+    },
+    "134": {
+      "$type": "number",
+      "$value": 134
+    },
+    "135": {
+      "$type": "number",
+      "$value": 135
+    },
+    "136": {
+      "$type": "number",
+      "$value": 136
+    },
+    "138": {
+      "$type": "number",
+      "$value": 138
+    },
+    "139": {
+      "$type": "number",
+      "$value": 139
+    },
+    "143": {
+      "$type": "number",
+      "$value": 143
+    },
+    "150": {
+      "$type": "number",
+      "$value": 150
+    },
+    "153": {
+      "$type": "number",
+      "$value": 153
+    },
+    "157": {
+      "$type": "number",
+      "$value": 157
+    },
+    "163": {
+      "$type": "number",
+      "$value": 163
+    },
+    "164": {
+      "$type": "number",
+      "$value": 164
+    },
+    "167": {
+      "$type": "number",
+      "$value": 167
+    },
+    "168": {
+      "$type": "number",
+      "$value": 168
+    },
+    "175": {
+      "$type": "number",
+      "$value": 175
+    },
+    "179": {
+      "$type": "number",
+      "$value": 179
+    },
+    "183": {
+      "$type": "number",
+      "$value": 183
+    },
+    "186": {
+      "$type": "number",
+      "$value": 186
+    },
+    "187": {
+      "$type": "number",
+      "$value": 187
+    },
+    "190": {
+      "$type": "number",
+      "$value": 190
+    },
+    "193": {
+      "$type": "number",
+      "$value": 193
+    },
+    "197": {
+      "$type": "number",
+      "$value": 197
+    },
+    "219": {
+      "$type": "number",
+      "$value": 219
+    },
+    "227": {
+      "$type": "number",
+      "$value": 227
+    },
+    "231": {
+      "$type": "number",
+      "$value": 231
+    },
+    "239": {
+      "$type": "number",
+      "$value": 239
+    },
+    "243": {
+      "$type": "number",
+      "$value": 243
+    },
+    "249": {
+      "$type": "number",
+      "$value": 249
+    },
+    "251": {
+      "$type": "number",
+      "$value": 251
+    },
+    "255": {
+      "$type": "number",
+      "$value": 255
+    },
+    "257": {
+      "$type": "number",
+      "$value": 257
+    },
+    "268": {
+      "$type": "number",
+      "$value": 268
+    },
+    "274": {
+      "$type": "number",
+      "$value": 274
+    },
+    "275": {
+      "$type": "number",
+      "$value": 275
+    },
+    "306": {
+      "$type": "number",
+      "$value": 306
+    },
+    "311": {
+      "$type": "number",
+      "$value": 311
+    },
+    "312": {
+      "$type": "number",
+      "$value": 312
+    },
+    "313": {
+      "$type": "number",
+      "$value": 313
+    },
+    "318": {
+      "$type": "number",
+      "$value": 318
+    },
+    "320": {
+      "$type": "number",
+      "$value": 320
+    },
+    "323": {
+      "$type": "number",
+      "$value": 323
+    },
+    "329": {
+      "$type": "number",
+      "$value": 329
+    },
+    "346": {
+      "$type": "number",
+      "$value": 346
+    },
+    "358": {
+      "$type": "number",
+      "$value": 358
+    },
+    "364": {
+      "$type": "number",
+      "$value": 364
+    },
+    "369": {
+      "$type": "number",
+      "$value": 369
+    },
+    "370": {
+      "$type": "number",
+      "$value": 370
+    },
+    "371": {
+      "$type": "number",
+      "$value": 371
+    },
+    "374": {
+      "$type": "number",
+      "$value": 374
+    },
+    "376": {
+      "$type": "number",
+      "$value": 376
+    },
+    "384": {
+      "$type": "number",
+      "$value": 384
+    },
+    "428": {
+      "$type": "number",
+      "$value": 428
+    },
+    "868": {
+      "$type": "number",
+      "$value": 868
+    },
+    "1920": {
+      "$type": "number",
+      "$value": 1920
+    },
+    "321_01": {
+      "$type": "number",
+      "$value": 321.01
+    },
+    "86_21": {
+      "$type": "number",
+      "$value": 86.21
+    },
+    "57_41": {
+      "$type": "number",
+      "$value": 57.41
+    },
+    "84_01": {
+      "$type": "number",
+      "$value": 84.01
+    },
+    "65_19": {
+      "$type": "number",
+      "$value": 65.19
+    },
+    "65_56": {
+      "$type": "number",
+      "$value": 65.56
+    },
+    "9_02": {
+      "$type": "number",
+      "$value": 9.02
+    },
+    "9_3": {
+      "$type": "number",
+      "$value": 9.3
+    },
+    "9_27": {
+      "$type": "number",
+      "$value": 9.27
+    },
+    "8_92": {
+      "$type": "number",
+      "$value": 8.92
+    },
+    "14_45": {
+      "$type": "number",
+      "$value": 14.45
+    },
+    "73_78": {
+      "$type": "number",
+      "$value": 73.78
+    },
+    "80_78": {
+      "$type": "number",
+      "$value": 80.78
+    },
+    "24_66": {
+      "$type": "number",
+      "$value": 24.66
+    },
+    "72_39": {
+      "$type": "number",
+      "$value": 72.39
+    },
+    "21_43": {
+      "$type": "number",
+      "$value": 21.43
+    },
+    "24_65": {
+      "$type": "number",
+      "$value": 24.65
+    },
+    "77_35": {
+      "$type": "number",
+      "$value": 77.35
+    },
+    "77_74": {
+      "$type": "number",
+      "$value": 77.74
+    },
+    "18_18": {
+      "$type": "number",
+      "$value": 18.18
+    },
+    "49_94": {
+      "$type": "number",
+      "$value": 49.94
+    },
+    "3_26": {
+      "$type": "number",
+      "$value": 3.26
+    },
+    "28_5": {
+      "$type": "number",
+      "$value": 28.5
+    },
+    "26_68": {
+      "$type": "number",
+      "$value": 26.68
+    },
+    "5_06": {
+      "$type": "number",
+      "$value": 5.06
+    },
+    "12_83": {
+      "$type": "number",
+      "$value": 12.83
+    },
+    "21_74": {
+      "$type": "number",
+      "$value": 21.74
+    },
+    "8_01": {
+      "$type": "number",
+      "$value": 8.01
+    },
+    "21_89": {
+      "$type": "number",
+      "$value": 21.89
+    },
+    "34_56": {
+      "$type": "number",
+      "$value": 34.56
+    },
+    "61_14": {
+      "$type": "number",
+      "$value": 61.14
+    },
+    "237_47": {
+      "$type": "number",
+      "$value": 237.47
+    },
+    "292_69": {
+      "$type": "number",
+      "$value": 292.69
+    },
+    "33_69": {
+      "$type": "number",
+      "$value": 33.69
+    },
+    "17_03": {
+      "$type": "number",
+      "$value": 17.03
+    },
+    "5_11": {
+      "$type": "number",
+      "$value": 5.11
+    },
+    "6_34": {
+      "$type": "number",
+      "$value": 6.34
+    },
+    "13_24": {
+      "$type": "number",
+      "$value": 13.24
+    },
+    "16_14": {
+      "$type": "number",
+      "$value": 16.14
+    },
+    "2_39": {
+      "$type": "number",
+      "$value": 2.39
+    },
+    "3_21": {
+      "$type": "number",
+      "$value": 3.21
+    },
+    "11_39": {
+      "$type": "number",
+      "$value": 11.39
+    },
+    "15_96": {
+      "$type": "number",
+      "$value": 15.96
+    },
+    "3_2": {
+      "$type": "number",
+      "$value": 3.2
+    },
+    "13_64": {
+      "$type": "number",
+      "$value": 13.64
+    },
+    "4_1": {
+      "$type": "number",
+      "$value": 4.1
+    },
+    "14_62": {
+      "$type": "number",
+      "$value": 14.62
+    },
+    "12_97": {
+      "$type": "number",
+      "$value": 12.97
+    },
+    "33_16": {
+      "$type": "number",
+      "$value": 33.16
+    },
+    "27_16": {
+      "$type": "number",
+      "$value": 27.16
+    },
+    "5_77": {
+      "$type": "number",
+      "$value": 5.77
+    },
+    "12_42": {
+      "$type": "number",
+      "$value": 12.42
+    },
+    "34_04": {
+      "$type": "number",
+      "$value": 34.04
+    },
+    "9_12": {
+      "$type": "number",
+      "$value": 9.12
+    },
+    "9_32": {
+      "$type": "number",
+      "$value": 9.32
+    },
+    "9_35": {
+      "$type": "number",
+      "$value": 9.35
+    },
+    "15_39": {
+      "$type": "number",
+      "$value": 15.39
+    },
+    "16_77": {
+      "$type": "number",
+      "$value": 16.77
+    },
+    "69_92": {
+      "$type": "number",
+      "$value": 69.92
+    },
+    "53_46": {
+      "$type": "number",
+      "$value": 53.46
+    },
+    "53_59": {
+      "$type": "number",
+      "$value": 53.59
+    },
+    "14_23": {
+      "$type": "number",
+      "$value": 14.23
+    },
+    "15_86": {
+      "$type": "number",
+      "$value": 15.86
+    },
+    "6_15": {
+      "$type": "number",
+      "$value": 6.15
+    },
+    "11_8": {
+      "$type": "number",
+      "$value": 11.8
+    },
+    "3_64": {
+      "$type": "number",
+      "$value": 3.64
+    },
+    "3_65": {
+      "$type": "number",
+      "$value": 3.65
+    },
+    "2_42": {
+      "$type": "number",
+      "$value": 2.42
+    },
+    "1_38": {
+      "$type": "number",
+      "$value": 1.38
+    },
+    "0_17": {
+      "$type": "number",
+      "$value": 0.17
+    },
+    "1_05": {
+      "$type": "number",
+      "$value": 1.05
+    },
+    "2_12": {
+      "$type": "number",
+      "$value": 2.12
+    },
+    "3_02": {
+      "$type": "number",
+      "$value": 3.02
+    },
+    "3_56": {
+      "$type": "number",
+      "$value": 3.56
+    },
+    "3_72": {
+      "$type": "number",
+      "$value": 3.72
+    },
+    "3_49": {
+      "$type": "number",
+      "$value": 3.49
+    },
+    "2_86": {
+      "$type": "number",
+      "$value": 2.86
+    },
+    "1_93": {
+      "$type": "number",
+      "$value": 1.93
+    },
+    "0_79": {
+      "$type": "number",
+      "$value": 0.79
+    },
+    "0_44": {
+      "$type": "number",
+      "$value": 0.44
+    },
+    "1_62": {
+      "$type": "number",
+      "$value": 1.62
+    },
+    "2_63": {
+      "$type": "number",
+      "$value": 2.63
+    },
+    "3_33": {
+      "$type": "number",
+      "$value": 3.33
+    },
+    "3_69": {
+      "$type": "number",
+      "$value": 3.69
+    },
+    "3_74": {
+      "$type": "number",
+      "$value": 3.74
+    },
+    "99_31": {
+      "$type": "number",
+      "$value": 99.31
+    },
+    "99_01": {
+      "$type": "number",
+      "$value": 99.01
+    },
+    "47_37": {
+      "$type": "number",
+      "$value": 47.37
+    },
+    "6_08": {
+      "$type": "number",
+      "$value": 6.08
+    },
+    "4_16": {
+      "$type": "number",
+      "$value": 4.16
+    },
+    "3_37": {
+      "$type": "number",
+      "$value": 3.37
+    },
+    "3_62": {
+      "$type": "number",
+      "$value": 3.62
+    },
+    "5_05": {
+      "$type": "number",
+      "$value": 5.05
+    },
+    "4_74": {
+      "$type": "number",
+      "$value": 4.74
+    },
+    "5_68": {
+      "$type": "number",
+      "$value": 5.68
+    },
+    "6_62": {
+      "$type": "number",
+      "$value": 6.62
+    },
+    "6_63": {
+      "$type": "number",
+      "$value": 6.63
+    },
+    "189_65": {
+      "$type": "number",
+      "$value": 189.65
+    },
+    "72_98": {
+      "$type": "number",
+      "$value": 72.98
+    },
+    "7_49": {
+      "$type": "number",
+      "$value": 7.49
+    },
+    "66_44": {
+      "$type": "number",
+      "$value": 66.44
+    },
+    "10_15": {
+      "$type": "number",
+      "$value": 10.15
+    },
+    "10_18": {
+      "$type": "number",
+      "$value": 10.18
+    },
+    "3_71": {
+      "$type": "number",
+      "$value": 3.71
+    },
+    "38_7": {
+      "$type": "number",
+      "$value": 38.7
+    },
+    "0_37": {
+      "$type": "number",
+      "$value": 0.37
+    },
+    "95_79": {
+      "$type": "number",
+      "$value": 95.79
+    },
+    "12_27": {
+      "$type": "number",
+      "$value": 12.27
+    },
+    "2_71": {
+      "$type": "number",
+      "$value": 2.71
+    },
+    "4_08": {
+      "$type": "number",
+      "$value": 4.08
+    },
+    "6_26": {
+      "$type": "number",
+      "$value": 6.26
+    },
+    "6_12": {
+      "$type": "number",
+      "$value": 6.12
+    },
+    "7_47": {
+      "$type": "number",
+      "$value": 7.47
+    },
+    "2_91": {
+      "$type": "number",
+      "$value": 2.91
+    },
+    "3_24": {
+      "$type": "number",
+      "$value": 3.24
+    },
+    "49_39": {
+      "$type": "number",
+      "$value": 49.39
+    },
+    "29_55": {
+      "$type": "number",
+      "$value": 29.55
+    },
+    "6_14": {
+      "$type": "number",
+      "$value": 6.14
+    },
+    "9_98": {
+      "$type": "number",
+      "$value": 9.98
+    },
+    "67_87": {
+      "$type": "number",
+      "$value": 67.87
+    },
+    "66_06": {
+      "$type": "number",
+      "$value": 66.06
+    },
+    "40_14": {
+      "$type": "number",
+      "$value": 40.14
+    },
+    "10_63": {
+      "$type": "number",
+      "$value": 10.63
+    },
+    "40_88": {
+      "$type": "number",
+      "$value": 40.88
+    },
+    "24_49": {
+      "$type": "number",
+      "$value": 24.49
+    },
+    "28_21": {
+      "$type": "number",
+      "$value": 28.21
+    },
+    "4_25": {
+      "$type": "number",
+      "$value": 4.25
+    },
+    "39_6": {
+      "$type": "number",
+      "$value": 39.6
+    },
+    "39_7": {
+      "$type": "number",
+      "$value": 39.7
+    },
+    "3_44": {
+      "$type": "number",
+      "$value": 3.44
+    },
+    "2_6": {
+      "$type": "number",
+      "$value": 2.6
+    },
+    "4_22": {
+      "$type": "number",
+      "$value": 4.22
+    },
+    "41_31": {
+      "$type": "number",
+      "$value": 41.31
+    },
+    "3_18": {
+      "$type": "number",
+      "$value": 3.18
+    },
+    "41_25": {
+      "$type": "number",
+      "$value": 41.25
+    },
+    "3_77": {
+      "$type": "number",
+      "$value": 3.77
+    },
+    "2_75": {
+      "$type": "number",
+      "$value": 2.75
+    },
+    "1_86": {
+      "$type": "number",
+      "$value": 1.86
+    },
+    "4_31": {
+      "$type": "number",
+      "$value": 4.31
+    },
+    "90_27": {
+      "$type": "number",
+      "$value": 90.27
+    },
+    "114_01": {
+      "$type": "number",
+      "$value": 114.01
+    },
+    "83_35": {
+      "$type": "number",
+      "$value": 83.35
+    },
+    "20_98": {
+      "$type": "number",
+      "$value": 20.98
+    },
+    "8_04": {
+      "$type": "number",
+      "$value": 8.04
+    },
+    "11_24": {
+      "$type": "number",
+      "$value": 11.24
+    },
+    "2_68": {
+      "$type": "number",
+      "$value": 2.68
+    },
+    "75_11": {
+      "$type": "number",
+      "$value": 75.11
+    },
+    "71_39": {
+      "$type": "number",
+      "$value": 71.39
+    },
+    "35_62": {
+      "$type": "number",
+      "$value": 35.62
+    },
+    "7_86": {
+      "$type": "number",
+      "$value": 7.86
+    },
+    "2_94": {
+      "$type": "number",
+      "$value": 2.94
+    },
+    "71_28": {
+      "$type": "number",
+      "$value": 71.28
+    },
+    "16_65": {
+      "$type": "number",
+      "$value": 16.65
+    },
+    "4_98": {
+      "$type": "number",
+      "$value": 4.98
+    },
+    "5_53": {
+      "$type": "number",
+      "$value": 5.53
+    },
+    "93_03": {
+      "$type": "number",
+      "$value": 93.03
+    },
+    "62_59": {
+      "$type": "number",
+      "$value": 62.59
+    },
+    "53_21": {
+      "$type": "number",
+      "$value": 53.21
+    },
+    "191_08": {
+      "$type": "number",
+      "$value": 191.08
+    },
+    "21_55": {
+      "$type": "number",
+      "$value": 21.55
+    },
+    "20_56": {
+      "$type": "number",
+      "$value": 20.56
+    },
+    "20_82": {
+      "$type": "number",
+      "$value": 20.82
+    },
+    "170_12": {
+      "$type": "number",
+      "$value": 170.12
+    },
+    "61_03": {
+      "$type": "number",
+      "$value": 61.03
+    },
+    "48_43": {
+      "$type": "number",
+      "$value": 48.43
+    },
+    "51_56": {
+      "$type": "number",
+      "$value": 51.56
+    },
+    "7_91": {
+      "$type": "number",
+      "$value": 7.91
+    },
+    "6_85": {
+      "$type": "number",
+      "$value": 6.85
+    },
+    "5_84": {
+      "$type": "number",
+      "$value": 5.84
+    },
+    "2_4": {
+      "$type": "number",
+      "$value": 2.4
+    },
+    "3_12": {
+      "$type": "number",
+      "$value": 3.12
+    },
+    "2_66": {
+      "$type": "number",
+      "$value": 2.66
+    },
+    "1_1": {
+      "$type": "number",
+      "$value": 1.1
+    },
+    "4_9": {
+      "$type": "number",
+      "$value": 4.9
+    },
+    "4_18": {
+      "$type": "number",
+      "$value": 4.18
+    },
+    "1_72": {
+      "$type": "number",
+      "$value": 1.72
+    },
+    "3_58": {
+      "$type": "number",
+      "$value": 3.58
+    },
+    "3_55": {
+      "$type": "number",
+      "$value": 3.55
+    },
+    "3_41": {
+      "$type": "number",
+      "$value": 3.41
+    },
+    "7_82": {
+      "$type": "number",
+      "$value": 7.82
+    },
+    "1_52": {
+      "$type": "number",
+      "$value": 1.52
+    },
+    "16_75": {
+      "$type": "number",
+      "$value": 16.75
+    },
+    "2_14": {
+      "$type": "number",
+      "$value": 2.14
+    },
+    "47_76": {
+      "$type": "number",
+      "$value": 47.76
+    },
+    "1_99": {
+      "$type": "number",
+      "$value": 1.99
+    },
+    "3_38": {
+      "$type": "number",
+      "$value": 3.38
+    },
+    "0_99": {
+      "$type": "number",
+      "$value": 0.99
+    },
+    "3_23": {
+      "$type": "number",
+      "$value": 3.23
+    },
+    "4_67": {
+      "$type": "number",
+      "$value": 4.67
+    },
+    "33_77": {
+      "$type": "number",
+      "$value": 33.77
+    },
+    "29_81": {
+      "$type": "number",
+      "$value": 29.81
+    },
+    "27_48": {
+      "$type": "number",
+      "$value": 27.48
+    },
+    "1_32": {
+      "$type": "number",
+      "$value": 1.32
+    },
+    "14_1": {
+      "$type": "number",
+      "$value": 14.1
+    },
+    "1_08": {
+      "$type": "number",
+      "$value": 1.08
+    },
+    "21_88": {
+      "$type": "number",
+      "$value": 21.88
+    },
+    "3_67": {
+      "$type": "number",
+      "$value": 3.67
+    },
+    "2_85": {
+      "$type": "number",
+      "$value": 2.85
+    },
+    "16_38": {
+      "$type": "number",
+      "$value": 16.38
+    },
+    "1_95": {
+      "$type": "number",
+      "$value": 1.95
+    },
+    "1_82": {
+      "$type": "number",
+      "$value": 1.82
+    },
+    "0_29": {
+      "$type": "number",
+      "$value": 0.29
+    },
+    "1_2": {
+      "$type": "number",
+      "$value": 1.2
+    },
+    "1_85": {
+      "$type": "number",
+      "$value": 1.85
+    },
+    "0_32": {
+      "$type": "number",
+      "$value": 0.32
+    },
+    "1_42": {
+      "$type": "number",
+      "$value": 1.42
+    },
+    "3_42": {
+      "$type": "number",
+      "$value": 3.42
+    },
+    "13_45": {
+      "$type": "number",
+      "$value": 13.45
+    },
+    "0_7": {
+      "$type": "number",
+      "$value": 0.7
+    },
+    "0_3": {
+      "$type": "number",
+      "$value": 0.3
+    },
+    "1_48": {
+      "$type": "number",
+      "$value": 1.48
+    },
+    "2_97": {
+      "$type": "number",
+      "$value": 2.97
+    },
+    "0_33": {
+      "$type": "number",
+      "$value": 0.33
+    },
+    "1_39": {
+      "$type": "number",
+      "$value": 1.39
+    },
+    "1_07": {
+      "$type": "number",
+      "$value": 1.07
+    },
+    "0_47": {
+      "$type": "number",
+      "$value": 0.47
+    },
+    "3_59": {
+      "$type": "number",
+      "$value": 3.59
+    },
+    "3_54": {
+      "$type": "number",
+      "$value": 3.54
+    },
+    "0_16": {
+      "$type": "number",
+      "$value": 0.16
+    },
+    "6_05": {
+      "$type": "number",
+      "$value": 6.05
+    },
+    "0_58": {
+      "$type": "number",
+      "$value": 0.58
+    },
+    "2_53": {
+      "$type": "number",
+      "$value": 2.53
+    },
+    "0_71": {
+      "$type": "number",
+      "$value": 0.71
+    },
+    "0_69": {
+      "$type": "number",
+      "$value": 0.69
+    },
+    "0_78": {
+      "$type": "number",
+      "$value": 0.78
+    },
+    "0_85": {
+      "$type": "number",
+      "$value": 0.85
+    },
+    "1_53": {
+      "$type": "number",
+      "$value": 1.53
+    },
+    "0_36": {
+      "$type": "number",
+      "$value": 0.36
+    },
+    "1_49": {
+      "$type": "number",
+      "$value": 1.49
+    },
+    "0_28": {
+      "$type": "number",
+      "$value": 0.28
+    },
+    "0_45": {
+      "$type": "number",
+      "$value": 0.45
+    },
+    "0_55": {
+      "$type": "number",
+      "$value": 0.55
+    },
+    "5_64": {
+      "$type": "number",
+      "$value": 5.64
+    },
+    "91_22": {
+      "$type": "number",
+      "$value": 91.22
+    },
+    "72_38": {
+      "$type": "number",
+      "$value": 72.38
+    },
+    "77_06": {
+      "$type": "number",
+      "$value": 77.06
+    },
+    "11_82": {
+      "$type": "number",
+      "$value": 11.82
+    },
+    "10_23": {
+      "$type": "number",
+      "$value": 10.23
+    },
+    "8_72": {
+      "$type": "number",
+      "$value": 8.72
+    },
+    "5_63": {
+      "$type": "number",
+      "$value": 5.63
+    },
+    "3_98": {
+      "$type": "number",
+      "$value": 3.98
+    },
+    "1_65": {
+      "$type": "number",
+      "$value": 1.65
+    },
+    "8_62": {
+      "$type": "number",
+      "$value": 8.62
+    },
+    "7_33": {
+      "$type": "number",
+      "$value": 7.33
+    },
+    "6_24": {
+      "$type": "number",
+      "$value": 6.24
+    },
+    "2_57": {
+      "$type": "number",
+      "$value": 2.57
+    },
+    "5_36": {
+      "$type": "number",
+      "$value": 5.36
+    },
+    "1_64": {
+      "$type": "number",
+      "$value": 1.64
+    },
+    "5_31": {
+      "$type": "number",
+      "$value": 5.31
+    },
+    "5_1": {
+      "$type": "number",
+      "$value": 5.1
+    },
+    "11_68": {
+      "$type": "number",
+      "$value": 11.68
+    },
+    "2_28": {
+      "$type": "number",
+      "$value": 2.28
+    },
+    "25_04": {
+      "$type": "number",
+      "$value": 25.04
+    },
+    "3_19": {
+      "$type": "number",
+      "$value": 3.19
+    },
+    "25_03": {
+      "$type": "number",
+      "$value": 25.03
+    },
+    "71_38": {
+      "$type": "number",
+      "$value": 71.38
+    },
+    "4_82": {
+      "$type": "number",
+      "$value": 4.82
+    },
+    "6_98": {
+      "$type": "number",
+      "$value": 6.98
+    },
+    "50_48": {
+      "$type": "number",
+      "$value": 50.48
+    },
+    "44_56": {
+      "$type": "number",
+      "$value": 44.56
+    },
+    "41_07": {
+      "$type": "number",
+      "$value": 41.07
+    },
+    "2_78": {
+      "$type": "number",
+      "$value": 2.78
+    },
+    "1_97": {
+      "$type": "number",
+      "$value": 1.97
+    },
+    "21_08": {
+      "$type": "number",
+      "$value": 21.08
+    },
+    "1_61": {
+      "$type": "number",
+      "$value": 1.61
+    },
+    "32_71": {
+      "$type": "number",
+      "$value": 32.71
+    },
+    "5_48": {
+      "$type": "number",
+      "$value": 5.48
+    },
+    "4_26": {
+      "$type": "number",
+      "$value": 4.26
+    },
+    "24_48": {
+      "$type": "number",
+      "$value": 24.48
+    },
+    "2_72": {
+      "$type": "number",
+      "$value": 2.72
+    },
+    "0_43": {
+      "$type": "number",
+      "$value": 0.43
+    },
+    "1_79": {
+      "$type": "number",
+      "$value": 1.79
+    },
+    "2_77": {
+      "$type": "number",
+      "$value": 2.77
+    },
+    "0_48": {
+      "$type": "number",
+      "$value": 0.48
+    },
+    "20_1": {
+      "$type": "number",
+      "$value": 20.1
+    },
+    "2_99": {
+      "$type": "number",
+      "$value": 2.99
+    },
+    "2_22": {
+      "$type": "number",
+      "$value": 2.22
+    },
+    "4_44": {
+      "$type": "number",
+      "$value": 4.44
+    },
+    "0_49": {
+      "$type": "number",
+      "$value": 0.49
+    },
+    "2_08": {
+      "$type": "number",
+      "$value": 2.08
+    },
+    "1_04": {
+      "$type": "number",
+      "$value": 1.04
+    },
+    "5_37": {
+      "$type": "number",
+      "$value": 5.37
+    },
+    "5_29": {
+      "$type": "number",
+      "$value": 5.29
+    },
+    "0_24": {
+      "$type": "number",
+      "$value": 0.24
+    },
+    "2_43": {
+      "$type": "number",
+      "$value": 2.43
+    },
+    "9_05": {
+      "$type": "number",
+      "$value": 9.05
+    },
+    "0_87": {
+      "$type": "number",
+      "$value": 0.87
+    },
+    "3_78": {
+      "$type": "number",
+      "$value": 3.78
+    },
+    "1_03": {
+      "$type": "number",
+      "$value": 1.03
+    },
+    "1_17": {
+      "$type": "number",
+      "$value": 1.17
+    },
+    "1_27": {
+      "$type": "number",
+      "$value": 1.27
+    },
+    "2_29": {
+      "$type": "number",
+      "$value": 2.29
+    },
+    "0_54": {
+      "$type": "number",
+      "$value": 0.54
+    },
+    "2_23": {
+      "$type": "number",
+      "$value": 2.23
+    },
+    "0_42": {
+      "$type": "number",
+      "$value": 0.42
+    },
+    "0_67": {
+      "$type": "number",
+      "$value": 0.67
+    },
+    "0_81": {
+      "$type": "number",
+      "$value": 0.81
+    },
+    "8_43": {
+      "$type": "number",
+      "$value": 8.43
+    },
+    "9_77": {
+      "$type": "number",
+      "$value": 9.77
+    },
+    "19_57": {
+      "$type": "number",
+      "$value": 19.57
+    },
+    "19_6": {
+      "$type": "number",
+      "$value": 19.6
+    },
+    "17_18": {
+      "$type": "number",
+      "$value": 17.18
+    },
+    "15_98": {
+      "$type": "number",
+      "$value": 15.98
+    },
+    "15_94": {
+      "$type": "number",
+      "$value": 15.94
+    },
+    "7_01": {
+      "$type": "number",
+      "$value": 7.01
+    },
+    "16_04": {
+      "$type": "number",
+      "$value": 16.04
+    },
+    "3_7": {
+      "$type": "number",
+      "$value": 3.7
+    },
+    "7_41": {
+      "$type": "number",
+      "$value": 7.41
+    },
+    "16_83": {
+      "$type": "number",
+      "$value": 16.83
+    },
+    "18_5": {
+      "$type": "number",
+      "$value": 18.5
+    },
+    "19_13": {
+      "$type": "number",
+      "$value": 19.13
+    },
+    "15_2": {
+      "$type": "number",
+      "$value": 15.2
+    },
+    "4_94": {
+      "$type": "number",
+      "$value": 4.94
+    },
+    "8_5": {
+      "$type": "number",
+      "$value": 8.5
+    },
+    "44_95": {
+      "$type": "number",
+      "$value": 44.95
+    },
+    "16_67": {
+      "$type": "number",
+      "$value": 16.67
+    },
+    "13_59": {
+      "$type": "number",
+      "$value": 13.59
+    },
+    "20_01": {
+      "$type": "number",
+      "$value": 20.01
+    },
+    "13_2": {
+      "$type": "number",
+      "$value": 13.2
+    },
+    "6_7": {
+      "$type": "number",
+      "$value": 6.7
+    },
+    "15_84": {
+      "$type": "number",
+      "$value": 15.84
+    },
+    "14_74": {
+      "$type": "number",
+      "$value": 14.74
+    },
+    "19_97": {
+      "$type": "number",
+      "$value": 19.97
+    },
+    "17_9": {
+      "$type": "number",
+      "$value": 17.9
+    },
+    "15_3": {
+      "$type": "number",
+      "$value": 15.3
+    },
+    "121_88": {
+      "$type": "number",
+      "$value": 121.88
+    },
+    "98_8": {
+      "$type": "number",
+      "$value": 98.8
+    },
+    "13_85": {
+      "$type": "number",
+      "$value": 13.85
+    },
+    "282_55": {
+      "$type": "number",
+      "$value": 282.55
+    },
+    "259_47": {
+      "$type": "number",
+      "$value": 259.47
+    },
+    "343_31": {
+      "$type": "number",
+      "$value": 343.31
+    },
+    "109_88": {
+      "$type": "number",
+      "$value": 109.88
+    },
+    "85_87": {
+      "$type": "number",
+      "$value": 85.87
+    },
+    "94_55": {
+      "$type": "number",
+      "$value": 94.55
+    }
+  },
+  "height": {
+    "0": {
+      "$type": "number",
+      "$value": 0
+    },
+    "2": {
+      "$type": "number",
+      "$value": 2
+    },
+    "3": {
+      "$type": "number",
+      "$value": 3
+    },
+    "4": {
+      "$type": "number",
+      "$value": 4
+    },
+    "6": {
+      "$type": "number",
+      "$value": 6
+    },
+    "7": {
+      "$type": "number",
+      "$value": 7
+    },
+    "8": {
+      "$type": "number",
+      "$value": 8
+    },
+    "12": {
+      "$type": "number",
+      "$value": 12
+    },
+    "16": {
+      "$type": "number",
+      "$value": 16
+    },
+    "17": {
+      "$type": "number",
+      "$value": 17
+    },
+    "18": {
+      "$type": "number",
+      "$value": 18
+    },
+    "19": {
+      "$type": "number",
+      "$value": 19
+    },
+    "20": {
+      "$type": "number",
+      "$value": 20
+    },
+    "21": {
+      "$type": "number",
+      "$value": 21
+    },
+    "22": {
+      "$type": "number",
+      "$value": 22
+    },
+    "23": {
+      "$type": "number",
+      "$value": 23
+    },
+    "24": {
+      "$type": "number",
+      "$value": 24
+    },
+    "26": {
+      "$type": "number",
+      "$value": 26
+    },
+    "28": {
+      "$type": "number",
+      "$value": 28
+    },
+    "33": {
+      "$type": "number",
+      "$value": 33
+    },
+    "38": {
+      "$type": "number",
+      "$value": 38
+    },
+    "39": {
+      "$type": "number",
+      "$value": 39
+    },
+    "40": {
+      "$type": "number",
+      "$value": 40
+    },
+    "41": {
+      "$type": "number",
+      "$value": 41
+    },
+    "47": {
+      "$type": "number",
+      "$value": 47
+    },
+    "48": {
+      "$type": "number",
+      "$value": 48
+    },
+    "54": {
+      "$type": "number",
+      "$value": 54
+    },
+    "57": {
+      "$type": "number",
+      "$value": 57
+    },
+    "58": {
+      "$type": "number",
+      "$value": 58
+    },
+    "59": {
+      "$type": "number",
+      "$value": 59
+    },
+    "61": {
+      "$type": "number",
+      "$value": 61
+    },
+    "67": {
+      "$type": "number",
+      "$value": 67
+    },
+    "69": {
+      "$type": "number",
+      "$value": 69
+    },
+    "72": {
+      "$type": "number",
+      "$value": 72
+    },
+    "75": {
+      "$type": "number",
+      "$value": 75
+    },
+    "77": {
+      "$type": "number",
+      "$value": 77
+    },
+    "82": {
+      "$type": "number",
+      "$value": 82
+    },
+    "87": {
+      "$type": "number",
+      "$value": 87
+    },
+    "90": {
+      "$type": "number",
+      "$value": 90
+    },
+    "96": {
+      "$type": "number",
+      "$value": 96
+    },
+    "106": {
+      "$type": "number",
+      "$value": 106
+    },
+    "114": {
+      "$type": "number",
+      "$value": 114
+    },
+    "125": {
+      "$type": "number",
+      "$value": 125
+    },
+    "127": {
+      "$type": "number",
+      "$value": 127
+    },
+    "133": {
+      "$type": "number",
+      "$value": 133
+    },
+    "146": {
+      "$type": "number",
+      "$value": 146
+    },
+    "175": {
+      "$type": "number",
+      "$value": 175
+    },
+    "213": {
+      "$type": "number",
+      "$value": 213
+    },
+    "240": {
+      "$type": "number",
+      "$value": 240
+    },
+    "313": {
+      "$type": "number",
+      "$value": 313
+    },
+    "330": {
+      "$type": "number",
+      "$value": 330
+    },
+    "463": {
+      "$type": "number",
+      "$value": 463
+    },
+    "662": {
+      "$type": "number",
+      "$value": 662
+    },
+    "926": {
+      "$type": "number",
+      "$value": 926
+    },
+    "1080": {
+      "$type": "number",
+      "$value": 1080
+    },
+    "320_17": {
+      "$type": "number",
+      "$value": 320.17
+    },
+    "57_94": {
+      "$type": "number",
+      "$value": 57.94
+    },
+    "83_21": {
+      "$type": "number",
+      "$value": 83.21
+    },
+    "58_2": {
+      "$type": "number",
+      "$value": 58.2
+    },
+    "43_14": {
+      "$type": "number",
+      "$value": 43.14
+    },
+    "43_53": {
+      "$type": "number",
+      "$value": 43.53
+    },
+    "7_29": {
+      "$type": "number",
+      "$value": 7.29
+    },
+    "7_13": {
+      "$type": "number",
+      "$value": 7.13
+    },
+    "7_52": {
+      "$type": "number",
+      "$value": 7.52
+    },
+    "7_5": {
+      "$type": "number",
+      "$value": 7.5
+    },
+    "7_06": {
+      "$type": "number",
+      "$value": 7.06
+    },
+    "41_02": {
+      "$type": "number",
+      "$value": 41.02
+    },
+    "214_15": {
+      "$type": "number",
+      "$value": 214.15
+    },
+    "2_82": {
+      "$type": "number",
+      "$value": 2.82
+    },
+    "44_54": {
+      "$type": "number",
+      "$value": 44.54
+    },
+    "5_79": {
+      "$type": "number",
+      "$value": 5.79
+    },
+    "44_55": {
+      "$type": "number",
+      "$value": 44.55
+    },
+    "2_86": {
+      "$type": "number",
+      "$value": 2.86
+    },
+    "69_2": {
+      "$type": "number",
+      "$value": 69.2
+    },
+    "69_59": {
+      "$type": "number",
+      "$value": 69.59
+    },
+    "0_42": {
+      "$type": "number",
+      "$value": 0.42
+    },
+    "3_26": {
+      "$type": "number",
+      "$value": 3.26
+    },
+    "19_21": {
+      "$type": "number",
+      "$value": 19.21
+    },
+    "15_96": {
+      "$type": "number",
+      "$value": 15.96
+    },
+    "14_3": {
+      "$type": "number",
+      "$value": 14.3
+    },
+    "7_82": {
+      "$type": "number",
+      "$value": 7.82
+    },
+    "21_7": {
+      "$type": "number",
+      "$value": 21.7
+    },
+    "8_01": {
+      "$type": "number",
+      "$value": 8.01
+    },
+    "21_86": {
+      "$type": "number",
+      "$value": 21.86
+    },
+    "28_36": {
+      "$type": "number",
+      "$value": 28.36
+    },
+    "71_92": {
+      "$type": "number",
+      "$value": 71.92
+    },
+    "204_95": {
+      "$type": "number",
+      "$value": 204.95
+    },
+    "0_37": {
+      "$type": "number",
+      "$value": 0.37
+    },
+    "53_8": {
+      "$type": "number",
+      "$value": 53.8
+    },
+    "28_09": {
+      "$type": "number",
+      "$value": 28.09
+    },
+    "26_57": {
+      "$type": "number",
+      "$value": 26.57
+    },
+    "26_92": {
+      "$type": "number",
+      "$value": 26.92
+    },
+    "32_92": {
+      "$type": "number",
+      "$value": 32.92
+    },
+    "25_86": {
+      "$type": "number",
+      "$value": 25.86
+    },
+    "14_81": {
+      "$type": "number",
+      "$value": 14.81
+    },
+    "26_4": {
+      "$type": "number",
+      "$value": 26.4
+    },
+    "32_61": {
+      "$type": "number",
+      "$value": 32.61
+    },
+    "37_12": {
+      "$type": "number",
+      "$value": 37.12
+    },
+    "11_97": {
+      "$type": "number",
+      "$value": 11.97
+    },
+    "36_67": {
+      "$type": "number",
+      "$value": 36.67
+    },
+    "15_74": {
+      "$type": "number",
+      "$value": 15.74
+    },
+    "17_82": {
+      "$type": "number",
+      "$value": 17.82
+    },
+    "27_17": {
+      "$type": "number",
+      "$value": 27.17
+    },
+    "15_49": {
+      "$type": "number",
+      "$value": 15.49
+    },
+    "14_03": {
+      "$type": "number",
+      "$value": 14.03
+    },
+    "8_42": {
+      "$type": "number",
+      "$value": 8.42
+    },
+    "41_96": {
+      "$type": "number",
+      "$value": 41.96
+    },
+    "14_43": {
+      "$type": "number",
+      "$value": 14.43
+    },
+    "7_94": {
+      "$type": "number",
+      "$value": 7.94
+    },
+    "3_94": {
+      "$type": "number",
+      "$value": 3.94
+    },
+    "6_53": {
+      "$type": "number",
+      "$value": 6.53
+    },
+    "7_12": {
+      "$type": "number",
+      "$value": 7.12
+    },
+    "7_11": {
+      "$type": "number",
+      "$value": 7.11
+    },
+    "53_91": {
+      "$type": "number",
+      "$value": 53.91
+    },
+    "53_46": {
+      "$type": "number",
+      "$value": 53.46
+    },
+    "53_75": {
+      "$type": "number",
+      "$value": 53.75
+    },
+    "16_21": {
+      "$type": "number",
+      "$value": 16.21
+    },
+    "38_06": {
+      "$type": "number",
+      "$value": 38.06
+    },
+    "17_72": {
+      "$type": "number",
+      "$value": 17.72
+    },
+    "39_74": {
+      "$type": "number",
+      "$value": 39.74
+    },
+    "18_46": {
+      "$type": "number",
+      "$value": 18.46
+    },
+    "0_74": {
+      "$type": "number",
+      "$value": 0.74
+    },
+    "1_89": {
+      "$type": "number",
+      "$value": 1.89
+    },
+    "3_46": {
+      "$type": "number",
+      "$value": 3.46
+    },
+    "3_72": {
+      "$type": "number",
+      "$value": 3.72
+    },
+    "3_58": {
+      "$type": "number",
+      "$value": 3.58
+    },
+    "3_02": {
+      "$type": "number",
+      "$value": 3.02
+    },
+    "2_18": {
+      "$type": "number",
+      "$value": 2.18
+    },
+    "1_09": {
+      "$type": "number",
+      "$value": 1.09
+    },
+    "0_14": {
+      "$type": "number",
+      "$value": 0.14
+    },
+    "1_33": {
+      "$type": "number",
+      "$value": 1.33
+    },
+    "2_4": {
+      "$type": "number",
+      "$value": 2.4
+    },
+    "3_19": {
+      "$type": "number",
+      "$value": 3.19
+    },
+    "3_64": {
+      "$type": "number",
+      "$value": 3.64
+    },
+    "3_7": {
+      "$type": "number",
+      "$value": 3.7
+    },
+    "3_36": {
+      "$type": "number",
+      "$value": 3.36
+    },
+    "2_65": {
+      "$type": "number",
+      "$value": 2.65
+    },
+    "1_66": {
+      "$type": "number",
+      "$value": 1.66
+    },
+    "0_49": {
+      "$type": "number",
+      "$value": 0.49
+    },
+    "3_86": {
+      "$type": "number",
+      "$value": 3.86
+    },
+    "31_64": {
+      "$type": "number",
+      "$value": 31.64
+    },
+    "23_29": {
+      "$type": "number",
+      "$value": 23.29
+    },
+    "23_88": {
+      "$type": "number",
+      "$value": 23.88
+    },
+    "10_51": {
+      "$type": "number",
+      "$value": 10.51
+    },
+    "3_81": {
+      "$type": "number",
+      "$value": 3.81
+    },
+    "4_17": {
+      "$type": "number",
+      "$value": 4.17
+    },
+    "5_57": {
+      "$type": "number",
+      "$value": 5.57
+    },
+    "5_65": {
+      "$type": "number",
+      "$value": 5.65
+    },
+    "5_66": {
+      "$type": "number",
+      "$value": 5.66
+    },
+    "10_53": {
+      "$type": "number",
+      "$value": 10.53
+    },
+    "272_21": {
+      "$type": "number",
+      "$value": 272.21
+    },
+    "8_79": {
+      "$type": "number",
+      "$value": 8.79
+    },
+    "78_41": {
+      "$type": "number",
+      "$value": 78.41
+    },
+    "4_59": {
+      "$type": "number",
+      "$value": 4.59
+    },
+    "10_15": {
+      "$type": "number",
+      "$value": 10.15
+    },
+    "4_21": {
+      "$type": "number",
+      "$value": 4.21
+    },
+    "10_11": {
+      "$type": "number",
+      "$value": 10.11
+    },
+    "109_37": {
+      "$type": "number",
+      "$value": 109.37
+    },
+    "11_92": {
+      "$type": "number",
+      "$value": 11.92
+    },
+    "74_61": {
+      "$type": "number",
+      "$value": 74.61
+    },
+    "8_52": {
+      "$type": "number",
+      "$value": 8.52
+    },
+    "2_1": {
+      "$type": "number",
+      "$value": 2.1
+    },
+    "2_59": {
+      "$type": "number",
+      "$value": 2.59
+    },
+    "13_26": {
+      "$type": "number",
+      "$value": 13.26
+    },
+    "1_69": {
+      "$type": "number",
+      "$value": 1.69
+    },
+    "1_72": {
+      "$type": "number",
+      "$value": 1.72
+    },
+    "10_65": {
+      "$type": "number",
+      "$value": 10.65
+    },
+    "6_02": {
+      "$type": "number",
+      "$value": 6.02
+    },
+    "4_76": {
+      "$type": "number",
+      "$value": 4.76
+    },
+    "39_15": {
+      "$type": "number",
+      "$value": 39.15
+    },
+    "16_45": {
+      "$type": "number",
+      "$value": 16.45
+    },
+    "18_89": {
+      "$type": "number",
+      "$value": 18.89
+    },
+    "2_09": {
+      "$type": "number",
+      "$value": 2.09
+    },
+    "12_37": {
+      "$type": "number",
+      "$value": 12.37
+    },
+    "56_89": {
+      "$type": "number",
+      "$value": 56.89
+    },
+    "114_99": {
+      "$type": "number",
+      "$value": 114.99
+    },
+    "20_2": {
+      "$type": "number",
+      "$value": 20.2
+    },
+    "52_29": {
+      "$type": "number",
+      "$value": 52.29
+    },
+    "21_58": {
+      "$type": "number",
+      "$value": 21.58
+    },
+    "13_33": {
+      "$type": "number",
+      "$value": 13.33
+    },
+    "34_56": {
+      "$type": "number",
+      "$value": 34.56
+    },
+    "19_94": {
+      "$type": "number",
+      "$value": 19.94
+    },
+    "43_45": {
+      "$type": "number",
+      "$value": 43.45
+    },
+    "3_17": {
+      "$type": "number",
+      "$value": 3.17
+    },
+    "14_77": {
+      "$type": "number",
+      "$value": 14.77
+    },
+    "1_7": {
+      "$type": "number",
+      "$value": 1.7
+    },
+    "2_47": {
+      "$type": "number",
+      "$value": 2.47
+    },
+    "2_93": {
+      "$type": "number",
+      "$value": 2.93
+    },
+    "1_44": {
+      "$type": "number",
+      "$value": 1.44
+    },
+    "33_29": {
+      "$type": "number",
+      "$value": 33.29
+    },
+    "3_16": {
+      "$type": "number",
+      "$value": 3.16
+    },
+    "3_49": {
+      "$type": "number",
+      "$value": 3.49
+    },
+    "2_54": {
+      "$type": "number",
+      "$value": 2.54
+    },
+    "3_2": {
+      "$type": "number",
+      "$value": 3.2
+    },
+    "3_47": {
+      "$type": "number",
+      "$value": 3.47
+    },
+    "1_01": {
+      "$type": "number",
+      "$value": 1.01
+    },
+    "102_54": {
+      "$type": "number",
+      "$value": 102.54
+    },
+    "117_3": {
+      "$type": "number",
+      "$value": 117.3
+    },
+    "110_21": {
+      "$type": "number",
+      "$value": 110.21
+    },
+    "13_97": {
+      "$type": "number",
+      "$value": 13.97
+    },
+    "12_86": {
+      "$type": "number",
+      "$value": 12.86
+    },
+    "6_52": {
+      "$type": "number",
+      "$value": 6.52
+    },
+    "5_52": {
+      "$type": "number",
+      "$value": 5.52
+    },
+    "53_06": {
+      "$type": "number",
+      "$value": 53.06
+    },
+    "62_51": {
+      "$type": "number",
+      "$value": 62.51
+    },
+    "28_13": {
+      "$type": "number",
+      "$value": 28.13
+    },
+    "2_81": {
+      "$type": "number",
+      "$value": 2.81
+    },
+    "2_75": {
+      "$type": "number",
+      "$value": 2.75
+    },
+    "56_83": {
+      "$type": "number",
+      "$value": 56.83
+    },
+    "3_05": {
+      "$type": "number",
+      "$value": 3.05
+    },
+    "6_25": {
+      "$type": "number",
+      "$value": 6.25
+    },
+    "61_74": {
+      "$type": "number",
+      "$value": 61.74
+    },
+    "146_73": {
+      "$type": "number",
+      "$value": 146.73
+    },
+    "141_98": {
+      "$type": "number",
+      "$value": 141.98
+    },
+    "141_94": {
+      "$type": "number",
+      "$value": 141.94
+    },
+    "142_19": {
+      "$type": "number",
+      "$value": 142.19
+    },
+    "6_05": {
+      "$type": "number",
+      "$value": 6.05
+    },
+    "62_11": {
+      "$type": "number",
+      "$value": 62.11
+    },
+    "47_76": {
+      "$type": "number",
+      "$value": 47.76
+    },
+    "39_84": {
+      "$type": "number",
+      "$value": 39.84
+    },
+    "39_31": {
+      "$type": "number",
+      "$value": 39.31
+    },
+    "7_91": {
+      "$type": "number",
+      "$value": 7.91
+    },
+    "6_85": {
+      "$type": "number",
+      "$value": 6.85
+    },
+    "5_84": {
+      "$type": "number",
+      "$value": 5.84
+    },
+    "4_61": {
+      "$type": "number",
+      "$value": 4.61
+    },
+    "3_77": {
+      "$type": "number",
+      "$value": 3.77
+    },
+    "3_12": {
+      "$type": "number",
+      "$value": 3.12
+    },
+    "2_66": {
+      "$type": "number",
+      "$value": 2.66
+    },
+    "5_77": {
+      "$type": "number",
+      "$value": 5.77
+    },
+    "4_9": {
+      "$type": "number",
+      "$value": 4.9
+    },
+    "4_18": {
+      "$type": "number",
+      "$value": 4.18
+    },
+    "3_3": {
+      "$type": "number",
+      "$value": 3.3
+    },
+    "3_55": {
+      "$type": "number",
+      "$value": 3.55
+    },
+    "3_41": {
+      "$type": "number",
+      "$value": 3.41
+    },
+    "13_96": {
+      "$type": "number",
+      "$value": 13.96
+    },
+    "2_55": {
+      "$type": "number",
+      "$value": 2.55
+    },
+    "12_84": {
+      "$type": "number",
+      "$value": 12.84
+    },
+    "1_95": {
+      "$type": "number",
+      "$value": 1.95
+    },
+    "3_09": {
+      "$type": "number",
+      "$value": 3.09
+    },
+    "2_19": {
+      "$type": "number",
+      "$value": 2.19
+    },
+    "1_26": {
+      "$type": "number",
+      "$value": 1.26
+    },
+    "3_23": {
+      "$type": "number",
+      "$value": 3.23
+    },
+    "2_69": {
+      "$type": "number",
+      "$value": 2.69
+    },
+    "2_04": {
+      "$type": "number",
+      "$value": 2.04
+    },
+    "1_88": {
+      "$type": "number",
+      "$value": 1.88
+    },
+    "2_12": {
+      "$type": "number",
+      "$value": 2.12
+    },
+    "33_77": {
+      "$type": "number",
+      "$value": 33.77
+    },
+    "29_81": {
+      "$type": "number",
+      "$value": 29.81
+    },
+    "27_48": {
+      "$type": "number",
+      "$value": 27.48
+    },
+    "1_86": {
+      "$type": "number",
+      "$value": 1.86
+    },
+    "1_32": {
+      "$type": "number",
+      "$value": 1.32
+    },
+    "4_2": {
+      "$type": "number",
+      "$value": 4.2
+    },
+    "1_08": {
+      "$type": "number",
+      "$value": 1.08
+    },
+    "22_77": {
+      "$type": "number",
+      "$value": 22.77
+    },
+    "2_28": {
+      "$type": "number",
+      "$value": 2.28
+    },
+    "3_24": {
+      "$type": "number",
+      "$value": 3.24
+    },
+    "12_06": {
+      "$type": "number",
+      "$value": 12.06
+    },
+    "1_23": {
+      "$type": "number",
+      "$value": 1.23
+    },
+    "0_68": {
+      "$type": "number",
+      "$value": 0.68
+    },
+    "0_26": {
+      "$type": "number",
+      "$value": 0.26
+    },
+    "0_08": {
+      "$type": "number",
+      "$value": 0.08
+    },
+    "0_22": {
+      "$type": "number",
+      "$value": 0.22
+    },
+    "2_16": {
+      "$type": "number",
+      "$value": 2.16
+    },
+    "0_59": {
+      "$type": "number",
+      "$value": 0.59
+    },
+    "7_97": {
+      "$type": "number",
+      "$value": 7.97
+    },
+    "0_56": {
+      "$type": "number",
+      "$value": 0.56
+    },
+    "0_96": {
+      "$type": "number",
+      "$value": 0.96
+    },
+    "0_34": {
+      "$type": "number",
+      "$value": 0.34
+    },
+    "0_17": {
+      "$type": "number",
+      "$value": 0.17
+    },
+    "1_04": {
+      "$type": "number",
+      "$value": 1.04
+    },
+    "0_99": {
+      "$type": "number",
+      "$value": 0.99
+    },
+    "0_81": {
+      "$type": "number",
+      "$value": 0.81
+    },
+    "4_7": {
+      "$type": "number",
+      "$value": 4.7
+    },
+    "3_14": {
+      "$type": "number",
+      "$value": 3.14
+    },
+    "0_28": {
+      "$type": "number",
+      "$value": 0.28
+    },
+    "2_34": {
+      "$type": "number",
+      "$value": 2.34
+    },
+    "5_35": {
+      "$type": "number",
+      "$value": 5.35
+    },
+    "2_33": {
+      "$type": "number",
+      "$value": 2.33
+    },
+    "0_88": {
+      "$type": "number",
+      "$value": 0.88
+    },
+    "0_44": {
+      "$type": "number",
+      "$value": 0.44
+    },
+    "0_63": {
+      "$type": "number",
+      "$value": 0.63
+    },
+    "0_77": {
+      "$type": "number",
+      "$value": 0.77
+    },
+    "1_29": {
+      "$type": "number",
+      "$value": 1.29
+    },
+    "2_06": {
+      "$type": "number",
+      "$value": 2.06
+    },
+    "1_02": {
+      "$type": "number",
+      "$value": 1.02
+    },
+    "0_84": {
+      "$type": "number",
+      "$value": 0.84
+    },
+    "3_67": {
+      "$type": "number",
+      "$value": 3.67
+    },
+    "91_92": {
+      "$type": "number",
+      "$value": 91.92
+    },
+    "71_38": {
+      "$type": "number",
+      "$value": 71.38
+    },
+    "59_54": {
+      "$type": "number",
+      "$value": 59.54
+    },
+    "58_76": {
+      "$type": "number",
+      "$value": 58.76
+    },
+    "11_82": {
+      "$type": "number",
+      "$value": 11.82
+    },
+    "10_23": {
+      "$type": "number",
+      "$value": 10.23
+    },
+    "8_72": {
+      "$type": "number",
+      "$value": 8.72
+    },
+    "6_89": {
+      "$type": "number",
+      "$value": 6.89
+    },
+    "5_63": {
+      "$type": "number",
+      "$value": 5.63
+    },
+    "4_67": {
+      "$type": "number",
+      "$value": 4.67
+    },
+    "3_98": {
+      "$type": "number",
+      "$value": 3.98
+    },
+    "3_15": {
+      "$type": "number",
+      "$value": 3.15
+    },
+    "8_62": {
+      "$type": "number",
+      "$value": 8.62
+    },
+    "7_33": {
+      "$type": "number",
+      "$value": 7.33
+    },
+    "6_24": {
+      "$type": "number",
+      "$value": 6.24
+    },
+    "4_93": {
+      "$type": "number",
+      "$value": 4.93
+    },
+    "5_36": {
+      "$type": "number",
+      "$value": 5.36
+    },
+    "5_31": {
+      "$type": "number",
+      "$value": 5.31
+    },
+    "5_1": {
+      "$type": "number",
+      "$value": 5.1
+    },
+    "11_68": {
+      "$type": "number",
+      "$value": 11.68
+    },
+    "20_86": {
+      "$type": "number",
+      "$value": 20.86
+    },
+    "19_18": {
+      "$type": "number",
+      "$value": 19.18
+    },
+    "2_92": {
+      "$type": "number",
+      "$value": 2.92
+    },
+    "19_19": {
+      "$type": "number",
+      "$value": 19.19
+    },
+    "2_91": {
+      "$type": "number",
+      "$value": 2.91
+    },
+    "3_27": {
+      "$type": "number",
+      "$value": 3.27
+    },
+    "4_83": {
+      "$type": "number",
+      "$value": 4.83
+    },
+    "4_03": {
+      "$type": "number",
+      "$value": 4.03
+    },
+    "2_8": {
+      "$type": "number",
+      "$value": 2.8
+    },
+    "50_48": {
+      "$type": "number",
+      "$value": 50.48
+    },
+    "44_56": {
+      "$type": "number",
+      "$value": 44.56
+    },
+    "41_07": {
+      "$type": "number",
+      "$value": 41.07
+    },
+    "2_78": {
+      "$type": "number",
+      "$value": 2.78
+    },
+    "1_97": {
+      "$type": "number",
+      "$value": 1.97
+    },
+    "6_28": {
+      "$type": "number",
+      "$value": 6.28
+    },
+    "1_61": {
+      "$type": "number",
+      "$value": 1.61
+    },
+    "34_03": {
+      "$type": "number",
+      "$value": 34.03
+    },
+    "4_84": {
+      "$type": "number",
+      "$value": 4.84
+    },
+    "18_03": {
+      "$type": "number",
+      "$value": 18.03
+    },
+    "1_83": {
+      "$type": "number",
+      "$value": 1.83
+    },
+    "0_39": {
+      "$type": "number",
+      "$value": 0.39
+    },
+    "0_11": {
+      "$type": "number",
+      "$value": 0.11
+    },
+    "0_33": {
+      "$type": "number",
+      "$value": 0.33
+    },
+    "0_12": {
+      "$type": "number",
+      "$value": 0.12
+    },
+    "3_22": {
+      "$type": "number",
+      "$value": 3.22
+    },
+    "11_91": {
+      "$type": "number",
+      "$value": 11.91
+    },
+    "0_21": {
+      "$type": "number",
+      "$value": 0.21
+    },
+    "0_51": {
+      "$type": "number",
+      "$value": 0.51
+    },
+    "1_56": {
+      "$type": "number",
+      "$value": 1.56
+    },
+    "1_48": {
+      "$type": "number",
+      "$value": 1.48
+    },
+    "1_22": {
+      "$type": "number",
+      "$value": 1.22
+    },
+    "7_02": {
+      "$type": "number",
+      "$value": 7.02
+    },
+    "4_69": {
+      "$type": "number",
+      "$value": 4.69
+    },
+    "0_55": {
+      "$type": "number",
+      "$value": 0.55
+    },
+    "0_41": {
+      "$type": "number",
+      "$value": 0.41
+    },
+    "3_5": {
+      "$type": "number",
+      "$value": 3.5
+    },
+    "3_48": {
+      "$type": "number",
+      "$value": 3.48
+    },
+    "0_65": {
+      "$type": "number",
+      "$value": 0.65
+    },
+    "0_66": {
+      "$type": "number",
+      "$value": 0.66
+    },
+    "0_95": {
+      "$type": "number",
+      "$value": 0.95
+    },
+    "1_16": {
+      "$type": "number",
+      "$value": 1.16
+    },
+    "1_92": {
+      "$type": "number",
+      "$value": 1.92
+    },
+    "3_08": {
+      "$type": "number",
+      "$value": 3.08
+    },
+    "0_5": {
+      "$type": "number",
+      "$value": 0.5
+    },
+    "1_52": {
+      "$type": "number",
+      "$value": 1.52
+    },
+    "1_25": {
+      "$type": "number",
+      "$value": 1.25
+    },
+    "5_48": {
+      "$type": "number",
+      "$value": 5.48
+    },
+    "9_77": {
+      "$type": "number",
+      "$value": 9.77
+    },
+    "16_5": {
+      "$type": "number",
+      "$value": 16.5
+    },
+    "16_54": {
+      "$type": "number",
+      "$value": 16.54
+    },
+    "20_01": {
+      "$type": "number",
+      "$value": 20.01
+    },
+    "19_99": {
+      "$type": "number",
+      "$value": 19.99
+    },
+    "10_32": {
+      "$type": "number",
+      "$value": 10.32
+    },
+    "46_14": {
+      "$type": "number",
+      "$value": 46.14
+    },
+    "19_97": {
+      "$type": "number",
+      "$value": 19.97
+    },
+    "16_03": {
+      "$type": "number",
+      "$value": 16.03
+    },
+    "13_54": {
+      "$type": "number",
+      "$value": 13.54
+    },
+    "16_87": {
+      "$type": "number",
+      "$value": 16.87
+    },
+    "12_14": {
+      "$type": "number",
+      "$value": 12.14
+    },
+    "18_5": {
+      "$type": "number",
+      "$value": 18.5
+    },
+    "19_81": {
+      "$type": "number",
+      "$value": 19.81
+    },
+    "15_2": {
+      "$type": "number",
+      "$value": 15.2
+    },
+    "4_94": {
+      "$type": "number",
+      "$value": 4.94
+    },
+    "16_67": {
+      "$type": "number",
+      "$value": 16.67
+    },
+    "18_88": {
+      "$type": "number",
+      "$value": 18.88
+    },
+    "19_92": {
+      "$type": "number",
+      "$value": 19.92
+    },
+    "11_23": {
+      "$type": "number",
+      "$value": 11.23
+    },
+    "7_1": {
+      "$type": "number",
+      "$value": 7.1
+    },
+    "19_04": {
+      "$type": "number",
+      "$value": 19.04
+    },
+    "7_67": {
+      "$type": "number",
+      "$value": 7.67
+    },
+    "16_84": {
+      "$type": "number",
+      "$value": 16.84
+    },
+    "11_13": {
+      "$type": "number",
+      "$value": 11.13
+    },
+    "13_5": {
+      "$type": "number",
+      "$value": 13.5
+    },
+    "15_82": {
+      "$type": "number",
+      "$value": 15.82
+    },
+    "26_78": {
+      "$type": "number",
+      "$value": 26.78
+    },
+    "13_85": {
+      "$type": "number",
+      "$value": 13.85
+    },
+    "29_55": {
+      "$type": "number",
+      "$value": 29.55
+    },
+    "25_85": {
+      "$type": "number",
+      "$value": 25.85
+    },
+    "94_55": {
+      "$type": "number",
+      "$value": 94.55
+    }
+  }
+}
