@@ -182,7 +182,11 @@ class HomeScreen extends StatelessWidget {
             SizedBox(
               width: 183.0,
               height: 175.0,
-              child: Column(
+              child: Material(
+              type: MaterialType.transparency,
+              child: InkWell(
+                onTap: () => Navigator.of(context).pushNamed(AppRouter.taskDetailsRoute),
+                child: Column(
               mainAxisSize: MainAxisSize.min,
               mainAxisAlignment: MainAxisAlignment.start,
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -305,6 +309,8 @@ class HomeScreen extends StatelessWidget {
                 ),
                 ),
               ],
+            ),
+              ),
             ),
             ),
             SizedBox(

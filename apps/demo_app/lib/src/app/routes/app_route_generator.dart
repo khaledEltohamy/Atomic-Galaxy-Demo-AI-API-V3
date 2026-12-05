@@ -4,6 +4,10 @@
 import 'package:flutter/cupertino.dart';
 
 import 'app_router.dart';
+import '../../modules/Common/presentation/pages/splash.dart';
+import '../../modules/Common/presentation/pages/sign_in.dart';
+import '../../modules/Common/presentation/pages/home_screen.dart';
+import '../../modules/Common/presentation/pages/task_details.dart';
 
 class AppRouteGenerator {
   const AppRouteGenerator._();
@@ -12,6 +16,42 @@ class AppRouteGenerator {
     RouteSettings settings,
   ) {
     switch (settings.name) {
+      case AppRouter.splashRoute:
+        return CupertinoPageRoute(
+          settings: RouteSettings(
+            name: AppRouter.splashRoute,
+            arguments: settings.arguments,
+          ),
+          builder: (context) =>
+              const Splash(),
+        );
+      case AppRouter.signInRoute:
+        return CupertinoPageRoute(
+          settings: RouteSettings(
+            name: AppRouter.signInRoute,
+            arguments: settings.arguments,
+          ),
+          builder: (context) =>
+              const SignIn(),
+        );
+      case AppRouter.homeScreenRoute:
+        return CupertinoPageRoute(
+          settings: RouteSettings(
+            name: AppRouter.homeScreenRoute,
+            arguments: settings.arguments,
+          ),
+          builder: (context) =>
+              const HomeScreen(),
+        );
+      case AppRouter.taskDetailsRoute:
+        return CupertinoPageRoute(
+          settings: RouteSettings(
+            name: AppRouter.taskDetailsRoute,
+            arguments: settings.arguments,
+          ),
+          builder: (context) =>
+              const TaskDetails(),
+        );
       default:
         return null;
     }

@@ -4,6 +4,14 @@
 class AppRouter {
   const AppRouter._();
 
-  static const String initialRoute = '/';
+  static const String initialRoute = '/splash';
+
+  static const String splashRoute = '/splash';
+
+  static const String signInRoute = '/sign_in';
+
+  static const String homeScreenRoute = '/home_screen';
+
+  static const String taskDetailsRoute = '/task_details';
 
 }

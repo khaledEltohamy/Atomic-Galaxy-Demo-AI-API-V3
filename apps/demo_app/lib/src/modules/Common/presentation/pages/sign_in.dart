@@ -30,11 +30,17 @@ class SignIn extends StatelessWidget {
             SizedBox(
               width: 376.0,
               height: 67.0,
-              child: Container(
+              child: Material(
+              type: MaterialType.transparency,
+              child: InkWell(
+                onTap: () => Navigator.of(context).pushNamed(AppRouter.homeScreenRoute),
+                child: Container(
               width: 376.0,
               height: 67.0,
               decoration: BoxDecoration(
                 color: const Color(0xFFFED36A),
+              ),
+            ),
               ),
             ),
             ),
